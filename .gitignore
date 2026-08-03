@@ -1,0 +1,30 @@
+# Experimental and processed data
+*.csv
+*.tsv
+*.mtx
+*.mtx.gz
+*.rds
+*.RData
+*.Rhistory
+
+# Generated figures and documents
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.docx
+*.zip
+
+# Analysis output directories
+DEG/
+GSEA/
+Interaction/
+PCA/
+QC/
+Deconvolution/
+plots/
+output/
+
+# Local R project files
+.Rproj.user/
+*.Rproj
