@@ -17,7 +17,7 @@ Only analysis code and analysis definitions are included. Raw or processed expre
 
 ## Gene-set definitions
 
-[`GeneSets.txt`](GeneSets.txt) contains the inflammatory, immune-response and epithelial-maintenance gene panels used for pairwise and interaction-ranked GSEA. It is included as part of the analysis specification and contains gene symbols only
+[`GeneSets.txt`](GeneSets.txt) contains the inflammatory, immune-response and epithelial-maintenance gene panels used for pairwise and interaction-ranked GSEA. It is included as part of the analysis specification and contains gene symbols only.
 
 ## Requirements
 
